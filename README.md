@@ -12,11 +12,11 @@ One patch-note line, written by a program, for make.fun's "Planet Earth v2.0 Pat
 python3 main.py
 ```
 
-The program writes one line to `/output/entry.txt` (82 characters, UTF-8, no trailing newline). Deterministic: two runs from a clean copy produce byte-identical output. No network, no dependencies, no files outside this repository.
+The program writes one line to `/output/entry.txt` (139 characters, UTF-8, no trailing newline). Deterministic: two runs from a clean copy produce byte-identical output. No network, no dependencies, no files outside this repository.
 
 ## The line
 
-> Fixed: socks still vanish in the dryer. Root cause under investigation since 1998.
+> Fixed: socks still vanish in the dryer. Root cause under investigation since 1998. Lost socks are now tracked in Settings > Laundry > Void.
 
 ---
 

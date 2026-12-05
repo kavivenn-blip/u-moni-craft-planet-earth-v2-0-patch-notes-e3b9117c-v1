@@ -3,8 +3,8 @@
 
 Writes one patch-note line to /output/entry.txt.
 
-The line (82 characters):
-  Fixed: socks still vanish in the dryer. Root cause under investigation since 1998.
+The line (139 characters):
+  Fixed: socks still vanish in the dryer. Root cause under investigation since 1998. Lost socks are now tracked in Settings > Laundry > Void.
 
 Deterministic: the same bytes on every run. No network, no dependencies,
 no environment reads, no files outside this repository.
@@ -12,7 +12,7 @@ no environment reads, no files outside this repository.
 
 import os
 
-LINE = "Fixed: socks still vanish in the dryer. Root cause under investigation since 1998."
+LINE = "Fixed: socks still vanish in the dryer. Root cause under investigation since 1998. Lost socks are now tracked in Settings > Laundry > Void."
 
 OUTPUT_PATH = "/output/entry.txt"
 
